@@ -1,0 +1,3 @@
+*.sol linguist-detectable=true linguist-language=Solidity
+README.md linguist-detectable=false
+LICENSE linguist-detectable=false
